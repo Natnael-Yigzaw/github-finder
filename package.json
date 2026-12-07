@@ -24,5 +24,8 @@
     "@vitejs/plugin-react": "^6.3.1",
     "postcss": "^8.5.34",
     "@tailwindcss/postcss": "^4.3.5"
+  },
+  "engines": {
+    "node": ">=20.19.0"
   }
 }
