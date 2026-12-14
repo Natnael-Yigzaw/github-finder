@@ -20,7 +20,7 @@
   "devDependencies": {
     "daisyui": "^5.8.3",
     "tailwindcss": "^4.3.5",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "@vitejs/plugin-react": "^6.3.1",
     "postcss": "^8.5.34",
     "@tailwindcss/postcss": "^4.3.5"
